@@ -3,4 +3,6 @@
     <string name="lat">latitude</string>
     <string name="search">search</string>
     <string name="longe">longitude</string>
+    <string name="tmz">timezone</string>
+    <string name="temp">temperature</string>
 </resources>
